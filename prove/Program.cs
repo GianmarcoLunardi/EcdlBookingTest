@@ -1,6 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
 using LanguageExt;
+using prove_record;
 
 Either<int, int> Monad;
 
@@ -16,12 +17,14 @@ Monad.Match(
 
 
 Console.WriteLine("Prova Del Task");
-
-var esempio = new prove.Classe();
-
+/*
+ var esempio = new prove.Classe();
 var risultato = await esempio.MetodoAsync();
 
 risultato.Match(
     Right: value => Console.WriteLine($"Success: {value}"),
     Left: error => Console.WriteLine($"Failure: {error}")
 );
+*/
+
+// Inizio della prova del record

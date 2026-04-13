@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("prove")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0a7c81908e3f5bdd67e9658806f1a65a4a82a07")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7cf47b628b161bdf8ef01daaf4424611885b1629")]
 [assembly: System.Reflection.AssemblyProductAttribute("prove")]
 [assembly: System.Reflection.AssemblyTitleAttribute("prove")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
